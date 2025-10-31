@@ -1,0 +1,1 @@
+Este é a Wiki do CinePulse!
