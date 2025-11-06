@@ -8,7 +8,7 @@ O **Cine Pulse** é uma aplicação que analisa críticas de filmes e apresenta 
 
 O escopo do projeto é dividido em duas partes principais:
 
-Sistema Principal (MVP): Corresponde ao núcleo da disciplina. É o desenvolvimento de uma API RESTful para análise de sentimento, usando um modelo de ML treinado localmente.
+Sistema Principal (MVP): Corresponde ao núcleo da aplicação. É o desenvolvimento de uma API RESTful para análise de sentimento, usando um modelo de ML treinado localmente.
 
 Visão do Produto: Interface web para interação do usuário e a integração com um LLM externo (Gemini) para gerar resumos.
 
