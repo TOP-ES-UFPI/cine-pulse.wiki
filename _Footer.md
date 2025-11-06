@@ -63,3 +63,33 @@ RNF-06 (Dependência Externa): A funcionalidade de resumo (RF-10) dependerá da 
 RNF-07 (Custo): A funcionalidade de resumo terá um custo monetário por chamada de API externa.
 
 RNF-08 (Latência): A resposta do resumo (RF-10) pode levar vários segundos, o que é considerado aceitável para um recurso secundário e sob demanda.
+
+## 4. Métricas e Critérios de Sucesso
+
+Esta seção define os indicadores-chave para avaliar o desempenho e o sucesso do projeto.
+
+### 4.1. Métricas de Desempenho do Modelo (Core)
+
+Critérios para avaliar a qualidade do modelo de ML treinado localmente.
+
+Acurácia: A acurácia do modelo em um conjunto de teste reservado deve ser superior a 75%.
+
+Tamanho do Modelo: O arquivo do modelo serializado (.joblib) deve ter menos de 100MB para facilitar o versionamento e a implantação.
+
+### 4.2. Métricas de Desempenho do Sistema (Core)
+
+Critérios para avaliar a qualidade da engenharia de software da API (MVP).
+
+Latência da API: O tempo de resposta do endpoint /predict deve ser, em média, inferior a 500ms (conforme RNF-01).
+
+Cobertura de Teste: A suíte de testes deve atingir pelo menos 70% de cobertura do código nos módulos de lógica (conforme RNF-03).
+
+Sucesso de Build (CI): A pipeline de Integração Contínua no GitHub Actions deve ser executada com sucesso em todos os commits para o branch principal, garantindo que os testes passem.
+
+### 4.3. Métricas de Sucesso do Produto (Stretch)
+
+Critérios para avaliar o sucesso das funcionalidades da visão de produto.
+
+Taxa de Sucesso do Scraper: O script de web scraping (RF-06) deve conseguir coletar pelo menos 10 críticas em mais de 90% das tentativas.
+
+Engajamento com Resumo (LLM): (Hipotético) O número de vezes que a funcionalidade "Gerar Resumo da IA" (RF-08) é utilizada, indicando o valor percebido pelo usuário.
