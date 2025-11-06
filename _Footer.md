@@ -4,6 +4,18 @@
 O **Cine Pulse** é um dashboard interativo que analisa críticas de filmes e apresenta um **“Veredito IA”**, destacando pontos positivos e negativos com base nas opiniões do público.  
 O sistema busca oferecer uma **experiência fluida, inteligente e moderna**, inspirada em interfaces como Gemini e ChatGPT.
 
+Escopo e Requisitos do Projeto – CinePulse
+
+1. Introdução e Escopo
+
+Este documento detalha o escopo e os requisitos para o projeto CinePulse.
+
+O escopo do projeto é dividido em duas partes principais:
+
+Sistema Principal (MVP): Corresponde ao núcleo da disciplina. É o desenvolvimento de uma API RESTful para análise de sentimento, usando um modelo de ML treinado localmente.
+
+Visão do Produto (Stretch Goal): Funcionalidades adicionais que demonstram uma visão de produto completa. Isso inclui uma interface web para interação do usuário e a integração com um LLM externo (Gemini) para gerar resumos qualitativos.
+
 ---
 
 ## 📅 Cronograma de Entregas
