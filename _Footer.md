@@ -1,4 +1,4 @@
-# 🎬 Dashboard — Cine Pulse
+# 🎬 Cine Pulse
 
 ## 1. Objetivo Geral
 
