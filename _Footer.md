@@ -1,8 +1,10 @@
 # 🎬 Dashboard — Cine Pulse
 
-## 🧭 Objetivo Geral
-O **Cine Pulse** é um dashboard interativo que analisa críticas de filmes e apresenta um **“Veredito IA”**, destacando pontos positivos e negativos com base nas opiniões do público.  
-O sistema busca oferecer uma **experiência fluida, inteligente e moderna**, inspirada em interfaces como Gemini e ChatGPT.
+## 1. Objetivo Geral
+
+Este documento detalha os requisitos para o projeto **CinePulse**. O projeto consiste em um sistema principal (MVP), que é uma API de análise de sentimento com um modelo local, e uma visão de produto estendida (Stretch Goal), que adiciona uma interface web e resumos gerados por LLM.
+
+O **Cine Pulse** é um dashboard interativo que analisa críticas de filmes e apresenta uma ritica final gerada por IA, dando uma nota ao filme baseada nas analises disponíveis (modelo local), e destacando pontos positivos e negativos com base nas opiniões do público (LLM via API).
 
 O escopo do projeto é dividido em duas partes principais:
 
