@@ -66,8 +66,6 @@ RNF-08 (Latência): A resposta do resumo (RF-10) pode levar vários segundos, o 
 
 ## 4. Métricas e Critérios de Sucesso
 
-Esta seção define os indicadores-chave para avaliar o desempenho e o sucesso do projeto.
-
 ### 4.1. Métricas de Desempenho do Modelo (Core)
 
 Critérios para avaliar a qualidade do modelo de ML treinado localmente.
