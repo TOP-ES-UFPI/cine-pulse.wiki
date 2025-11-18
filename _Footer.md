@@ -97,3 +97,116 @@ Engajamento com Resumo (LLM): (Hipotético) O número de vezes que a funcionalid
 ## 2. Arquitetura
 
 <img width="1112" height="339" alt="poc_cinepulse drawio" src="https://github.com/user-attachments/assets/66ef11f7-5f3d-4518-bf2c-e152d6f0640e" />
+
+```mermaid
+flowchart LR
+    U[Usuário] -->|Busca Filme| FE[Front-end - Interface Web]
+    FE -->|Visualização Final| U
+
+    FE -->|Solicita Reviews| WS[Web Scraper]
+
+    WS -->|Coleta de Dados| SC[Site de Críticas]
+    SC -->|Reviews Coletadas| WS
+
+    WS -->|Lista de Reviews| API[API Backend]
+
+    API -->|Detecção de Sentimento| ML[Modelo Local]
+    ML -->|Score por Review| API
+
+    API -->|Gerar Resumo| GEM[Gemini]
+    GEM -->|Resumo Gerado| API
+
+    API -->|JSON - Score + Resumo| FE
+```
+
+### Visão Geral da Arquitetura
+
+A arquitetura proposta integra coleta automática de reviews, análise de sentimento supervisionada e geração de resumo através de LLMs. O objetivo é disponibilizar ao usuário uma visão consolidada sobre a recepção de um filme, resultando em um score de sentimento e um resumo interpretativo.
+
+A solução combina três camadas principais:
+
+1. _Interface Web_ (_Front-end_)
+2. Backend com API + _Web Scraper_
+3. Serviços de Inteligência Artificial (Modelo local e Gemini)
+
+#### 1. Front-end (_Interface Web_)
+
+O front-end é responsável pela interação com o usuário, permitindo a busca de um filme e exibindo o resultado final. Ele desempenha as seguintes funções:
+
+* Receber o nome do filme digitado pelo usuário
+* Enviar requisições para o backend solicitando análise
+* Exibir o score de sentimento e o resumo gerado
+* Apresentar o resumo das _rewiews_
+
+A interface atua como o ponto único de entrada do sistema.
+
+#### 2. _Web Scraper_
+
+O Web Scraper é responsável pela coleta automatizada dos reviews nos sites de críticas. Ele realiza:
+
+* Acesso ao site fornecido
+* Extração de textos de _reviews_
+* Padronização dos dados coletados
+* Entrega da lista de avaliações ao _backend_
+
+Ele é acionado sempre que o usuário solicita a análise de um filme.
+
+#### 3. Site de Críticas (Fonte de Dados)
+
+É o repositório externo dos _reviews_. A arquitetura não realiza alterações nessa camada; apenas consome os textos disponíveis publicamente.
+O _Web Scraper_ pode ser configurado para múltiplas fontes, ampliando a robustez da solução.
+
+#### 4. _API Backend_
+
+A API centraliza toda a lógica do sistema. Ela coordena o fluxo entre:
+
+* _Web Scraper_
+* Modelo de _Machine Learning_ local
+* Serviço _Gemini_ para sumarização
+* _Front-end_
+
+Suas funções principais incluem:
+
+* Receber a lista de _reviews_ coletados
+* Enviar os textos para o modelo de sentimento e receber o score
+* Agregar e processar os resultados
+* Solicitar ao _Gemini_ a criação de um resumo coerente
+* Retornar ao _front-end_ o resultado final em formato JSON
+
+#### 5. Modelo Local de Análise de Sentimento
+
+Esta camada representa o modelo supervisionado treinado previamente (por exemplo, _Logistic Regression_, SVM ou _Naive Bayes_ + TF-IDF).
+Responsabilidades:
+
+* Receber textos dos reviews
+* Realizar classificação binária (positivo/negativo)
+* Retornar o score de sentimento para a API
+* O modelo se mantém local para garantir controle, baixo custo operacional e previsibilidade.
+
+#### 6. Serviço _Gemini_ (Geração de Resumo)
+
+Após a análise de sentimento, a API encaminha:
+
+* _Reviews_
+* _Score_ agregado
+* Informações auxiliares
+
+Para que o _Gemini_ produza um resumo textual consistente, explicando a percepção geral das críticas.
+
+A API então retorna esse resumo ao _front-end_.
+
+#### 7. Fluxo Final
+
+O processo geral segue a seguinte sequência:
+
+1. Usuário busca um filme
+2. _Front-end_ solicita análise ao _backend_
+3. _Web Scraper_ coleta os reviews
+4. API envia os textos ao modelo local
+5. Modelo classifica os sentimentos
+6. API agrega os resultados e solicita um resumo ao _Gemini_
+7. API retorna ao _front-end_ um JSON contendo:
+      * _Score_ final de sentimento
+      * Resumo gerado
+      * _Reviews_ analisados
+8. O usuário visualiza o resultado final
