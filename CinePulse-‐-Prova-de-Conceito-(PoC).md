@@ -84,9 +84,9 @@ TF-IDF naturalmente dá pesos muito baixos para palavras extremamente comuns, co
 
 Mesmo quando a remoção explícita de _stopwords_ não é aplicada, o TF-IDF reduz consideravelmente sua influência no modelo.
 
-#### 3. Otimização de Funcionamento nos Algoritmos _Naive Bayes_, _Logistic Regression_ e SVM
+#### 3. Otimização de Funcionamento no Algoritmo _Naive Bayes_, _Logistic Regression_ e _SVM_
 
-Para os algoritmos _Naive Bayes_, _Logistic Regression_ e SVM  (será explicado mais na frente suas escolhas) que operam diretamente vetores numéricos, o TF-IDF fornece uma representação interpretável e linearmente separável, que tende a produzir modelos estáveis e com boa performance em classificação binária.
+Para os algoritmos _Naive Bayes_, _Logistic Regression_ e _SVM_, que operam diretamente vetores numéricos, o TF-IDF fornece uma representação interpretável e linearmente separável, que tende a produzir modelos estáveis e com boa performance em classificação binária.
 
 #### 4. Boa Representação sem Necessidade de Modelos Complexos
 
@@ -104,35 +104,23 @@ Para esta PoC, foi adotado um algoritmo de classificação: o _Naive Bayes_. Ess
 
 ### 1. _Logistic Regression_
 
-A Regressão Logísitica é adequada porque:
-
 * Funciona muito bem com dados vetorizados por TF-IDF;
 * É um modelo linear simples e eficiente para classificação binária;
 * Tem boa capacidade de generalização e tende a evitar overfitting;
 * É interpretável, permitindo identificar quais palavras mais contribuem para cada classe.
 
-Essas características tornam o modelo ideal para uma PoC que busca simplicidade e resultados consistentes.
-
 ### 2. _Naive Bayes_
-
-O _Naive Bayes_ é especialmente eficaz em classificação de textos porque:
 
 * Assume independência entre palavras, o que se ajusta bem a vetores TF-IDF;
 * Aprende rapidamente, mesmo com poucos dados;
 * É robusto a ruídos e funciona bem em ambientes com alta dimensionalidade.
 
-Ele serve como um excelente baseline e geralmente atinge resultados competitivos em análise de sentimento.
-
 ### 3. SVM (_Support Vector Machine_)
-
-O SVM é apropriado porque:
 
 * Lida muito bem com vetores esparsos e de alta dimensão, como os produzidos por TF-IDF;
 * É eficaz em separar classes mesmo em problemas onde os limites são complexos;
 * Costuma atingir uma das melhores acurácias entre modelos clássicos para NLP;
 * É resistente a _overfitting_, especialmente com o uso do _kernel_ linear.
-
-Por isso, SVM é um dos algoritmos mais utilizados em classificações binárias baseadas em texto.
 
 ## Treinamento do Modelo
 
@@ -153,7 +141,7 @@ Essas métricas ajudaram a entender quais tipos de erro o modelo tende a cometer
 
 ## Consolidação dos resultados
 
-Por fim, os resultados obtidos foram comparados com _benchmarks_ comumente observados em modelos tradicionais de análise de sentimento. Os valores alcançados confirmam que a solução é tecnicamente viável e pode servir como base para versões futuras mais robustas, incluindo modelos _deep learning_ ou _embeddings_ modernos.
+Por fim, os resultados obtidos foram comparados com _benchmarks_ comumente observados em modelos tradicionais de análise de sentimento. Os valores alcançados confirmam que a solução é tecnicamente viável e pode servir como base para versões futuras mais robustas.
 
 ## Arquitetura
 <img width="1112" height="339" alt="poc_cinepulse drawio" src="https://github.com/user-attachments/assets/a71e50f3-77a7-4452-8a20-59ada98ff3e3" />
