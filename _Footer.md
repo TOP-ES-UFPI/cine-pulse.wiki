@@ -91,3 +91,9 @@ Critérios para avaliar o sucesso das funcionalidades da visão de produto.
 Taxa de Sucesso do Scraper: O script de web scraping (RF-06) deve conseguir coletar pelo menos 10 críticas em mais de 90% das tentativas.
 
 Engajamento com Resumo (LLM): (Hipotético) O número de vezes que a funcionalidade "Gerar Resumo da IA" (RF-08) é utilizada, indicando o valor percebido pelo usuário.
+
+
+
+## 2. Arquitetura
+
+<img width="1112" height="339" alt="poc_cinepulse drawio" src="https://github.com/user-attachments/assets/66ef11f7-5f3d-4518-bf2c-e152d6f0640e" />
