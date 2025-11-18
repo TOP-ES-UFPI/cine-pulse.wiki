@@ -68,7 +68,7 @@ Após a coleta, os textos passaram por um conjunto de etapas de preparação, co
 
 * **Limpeza textual e normalização:** remoção de caracteres especiais, múltiplos espaços e elementos irrelevantes para a análise (como _tags_ HTML, caracteres especiais e números). Além da conversão de todo o texto para minúsculas, padronizando a análise de palavras equivalentes.
 * **Remoção de stopwords e representação vetorial:** eliminação de palavras muito frequentes que não agregam significado relevante para à classificação. Como o dataset só contempla _reviews_ em inglês, palavras como _"the", "is", "of"_ e _"but"_ serão removidas. Além disso, a utilização da técnica TF-IDF para transformar o texto em vetores númericos interpretáveis pelo algoritmo de aprendizado supervisionado.
-* **Divisão entre treino e teste:** separação do _dataset_ em subconjuntos, sendo 75% dos dados para treino (40.000 _rewiews_) e 25% para teste (10.000 _rewiews_), garantindo uma avaliação imparcial do modelo.
+* **Divisão entre treino e teste:** separação do _dataset_ em subconjuntos, sendo 80% dos dados para treino (40.000 _rewiews_) e 20% para teste (10.000 _rewiews_), garantindo uma avaliação imparcial do modelo.
 
 ### Escolha do TF-IDF
 
