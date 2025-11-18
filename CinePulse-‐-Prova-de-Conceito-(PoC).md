@@ -86,7 +86,7 @@ Mesmo quando a remoção explícita de _stopwords_ não é aplicada, o TF-IDF re
 
 #### 3. Otimização de Funcionamento nos Algoritmos _Naive Bayes_, _Logistic Regression_ e SVM
 
-Para os algoritmos _Naive Bayes_, _Logistic Regression_ e SVM  (será explicado mais na frente suas escolhas) que operas diretamente vetores numéricos, o TF-IDF fornece uma representação interpretável e linearmente separável, que tende a produzir modelos estáveis e com boa performance em classificação binária.
+Para os algoritmos _Naive Bayes_, _Logistic Regression_ e SVM  (será explicado mais na frente suas escolhas) que operam diretamente vetores numéricos, o TF-IDF fornece uma representação interpretável e linearmente separável, que tende a produzir modelos estáveis e com boa performance em classificação binária.
 
 #### 4. Boa Representação sem Necessidade de Modelos Complexos
 
@@ -106,7 +106,7 @@ Para esta PoC, foi adotado um algoritmo de classificação: o _Naive Bayes_. Ess
 
 A Regressão Logísitica é adequada porque:
 
-* Funciona muit bem com dados vetorizados por TF-IDF;
+* Funciona muito bem com dados vetorizados por TF-IDF;
 * É um modelo linear simples e eficiente para classificação binária;
 * Tem boa capacidade de generalização e tende a evitar overfitting;
 * É interpretável, permitindo identificar quais palavras mais contribuem para cada classe.
