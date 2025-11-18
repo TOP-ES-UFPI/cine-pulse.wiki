@@ -2,7 +2,7 @@
 
 Esta Prova de Conceito tem como objetivo demonstrar a viabilidade do uso de técnicas de Inteligência Artificial para realizar análise de sentimento em reviews de filmes. A proposta consiste em avaliar se um modelo de _Machine Learning_ é capaz de classificar adequadamente o sentimento expresso — positivo ou negativo.
 
-A motivação principal é validar se a aplicação de IA pode automatizar a classificação de grandes volumes de avaliações, reduzindo esforço manual e proporcionando insights que apoiem decisões, como recomendações personalizadas, monitoramento de recepção do público e entendimento geral da percepção sobre obras cinematográficas.
+A motivação principal é validar se a aplicação de IA pode automatizar a classificação de grandes volumes de avaliações.
 
 Neste estudo, são analisados apenas os elementos essenciais para comprovar a viabilidade técnica, servindo como base para futuras expansões do projeto.
 
