@@ -92,13 +92,13 @@ Para os algoritmos _Naive Bayes_, _Logistic Regression_ e _SVM_, que operam dire
 
 Palavras carregadas de emoção aparecem com frequência suficiente para que o TF-IDF capture seu impacto. Assim, mesmo sem _embaddings_ ou _transformers_, ele consegue fornecer ao modelo vetores que distinguem padrões de sentimento.
 
-## Considerações
+#### 5. Resultados do processamento
 
-O propósito dessa etapa é fornecer dados limpos, estruturados e consistentes para o modelo, assegurando que o desempenho avaliado reflita sua capacidade real de identificar sentimentos em reviews. A preparação é propositalmente simples, pois esta PoC busca validar o conceito e não otimizar ao máximo a acurácia do modelo.
+<img width="1790" height="1181" alt="image" src="https://github.com/user-attachments/assets/6dc6a20f-1074-48ce-b879-e6909a2d939d" />
 
 # Desenvolvimento da Solução
 
-Para esta PoC, foi adotado um algoritmo de classificação: o _Naive Bayes_. Esse modelo apresenta boa capacidade de generalização quando combinado com representações vetoriais baseadas em TF-IDF, além de serem eficientes e interpretáveis.
+Para esta PoC, foram testados os algoritmos _Naive Bayes_, _Logistic Regression_ e _SVM_. Esses modelos apresentam boa capacidade de generalização quando combinado com representações vetoriais baseadas em TF-IDF, além de serem eficientes e interpretáveis.
 
 ## Modelos
 
@@ -122,23 +122,10 @@ Para esta PoC, foi adotado um algoritmo de classificação: o _Naive Bayes_. Ess
 * Costuma atingir uma das melhores acurácias entre modelos clássicos para NLP;
 * É resistente a _overfitting_, especialmente com o uso do _kernel_ linear.
 
-## Treinamento do Modelo
+## Treinamento dos Modelos
 
-O modelo foi treinado utilizando o conjunto de dados vetorizado, com validação sobre o conjunto de teste para avaliar sua capacidade preditiva. Foram utilizados hiperparâmetros padrões, uma vez que o objetivo é não é otimizar desempenho máximo, mas validar a viabilidade da abordagem.
+Os modelos foram treinados utilizando o conjunto de dados vetorizado, com validação sobre o conjunto de teste para avaliar sua capacidade preditiva. Foram utilizados hiperparâmetros padrões, uma vez que o objetivo é não é otimizar desempenho máximo, mas validar a viabilidade da abordagem.
 
 ## Avaliação e Métricas de desempenho
 
-A avaliação do modelo foi realizada com base na métrica de acurácia, que é apropriada para tarefas de classificação binária com distribuição relativamente equilibrada entre positiva e negativa.
-Uma acurácia em torno de 80% foi considerada satisfatória, pois demonstra que o modelo é capaz de idenficar padrões de sentimentos de forma consistente.
-
-Também foram analisadas métricas complementares, como:
-
-* precisão
-* _recall_
-* matriz de confusão
-
-Essas métricas ajudaram a entender quais tipos de erro o modelo tende a cometer e sua distribuição entre as classes.
-
-## Consolidação dos resultados
-
-Por fim, os resultados obtidos foram comparados com _benchmarks_ comumente observados em modelos tradicionais de análise de sentimento. Os valores alcançados confirmam que a solução é tecnicamente viável e pode servir como base para versões futuras mais robustas.
+<img width="1589" height="1181" alt="image" src="https://github.com/user-attachments/assets/a3f1780a-0177-4166-9e56-d282d01444ba" />
