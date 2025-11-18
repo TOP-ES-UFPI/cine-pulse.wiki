@@ -142,7 +142,3 @@ Essas métricas ajudaram a entender quais tipos de erro o modelo tende a cometer
 ## Consolidação dos resultados
 
 Por fim, os resultados obtidos foram comparados com _benchmarks_ comumente observados em modelos tradicionais de análise de sentimento. Os valores alcançados confirmam que a solução é tecnicamente viável e pode servir como base para versões futuras mais robustas.
-
-## Arquitetura
-<img width="1112" height="339" alt="poc_cinepulse drawio" src="https://github.com/user-attachments/assets/a71e50f3-77a7-4452-8a20-59ada98ff3e3" />
- 
