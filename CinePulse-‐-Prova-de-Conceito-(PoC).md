@@ -84,7 +84,7 @@ TF-IDF naturalmente dá pesos muito baixos para palavras extremamente comuns, co
 
 Mesmo quando a remoção explícita de _stopwords_ não é aplicada, o TF-IDF reduz consideravelmente sua influência no modelo.
 
-#### 3. Otimização de Funcionamento no Algoritmo _Naive Bayes_
+#### 3. Otimização de Funcionamento nos Algoritmos _Naive Bayes_, _Logistic Regression_ e SVM
 
 Para os algoritmos _Naive Bayes_, _Logistic Regression_ e SVM  (será explicado mais na frente suas escolhas) que operas diretamente vetores numéricos, o TF-IDF fornece uma representação interpretável e linearmente separável, que tende a produzir modelos estáveis e com boa performance em classificação binária.
 
