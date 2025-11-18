@@ -96,8 +96,6 @@ Engajamento com Resumo (LLM): (Hipotético) O número de vezes que a funcionalid
 
 ## 2. Arquitetura
 
-<img width="1112" height="339" alt="poc_cinepulse drawio" src="https://github.com/user-attachments/assets/66ef11f7-5f3d-4518-bf2c-e152d6f0640e" />
-
 ```mermaid
 flowchart LR
     U[Usuário] -->|Busca Filme| FE[Front-end - Interface Web]
